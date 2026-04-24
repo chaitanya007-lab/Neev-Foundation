@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Neev Foundation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+        .logo {
+            position: absolute;
+            top: 10px;
+            left: 15px;
+            width:50px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#home" class="nav-logo">
+    <div class="logo-container">
+    <img src="neevlogo1.jpg" class="logo" alt="Neev Foundation Logo">
+    <span class="nav-logo-text">Neev Foundation</span>
+</div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#programs">Programs</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#team">Team</a></li>
+    <li><a href="https://docs.google.com/forms/d/1VF4PQ0nNXMIsBoaTXUxVgoHcVer2LhV7xieXawMf_M4/edit" target="_blank">Volunteer</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-donate-btn" onclick="document.getElementById('donate').scrollIntoView({behavior:'smooth'})">❤️ Donate</button>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="#home" onclick="closeMenu()">🏠 Home</a>
+  <a href="#about" onclick="closeMenu()">ℹ️ About</a>
+  <a href="#programs" onclick="closeMenu()">📚 Programs</a>
+  <a href="#gallery" onclick="closeMenu()">🖼️ Gallery</a>
+  <a href="#team" onclick="closeMenu()">👥 Team</a>
+  <a href="https://docs.google.com/forms/d/1VF4PQ0nNXMIsBoaTXUxVgoHcVer2LhV7xieXawMf_M4/edit" target="_blank" onclick="closeMenu()">🙌 Volunteer</a>
+  <a href="#contact" onclick="closeMenu()">📞 Contact</a>
+  <a href="#donate" onclick="closeMenu()">❤️ Donate</a>
+</div>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-bg-shape s1"></div>
+  <div class="hero-bg-shape s2"></div>
+  <div class="hero-bg-shape s3"></div>
+  <div class="hero-content">
+    <div class="hero-badge"><span class="dot"></span> Building Stronger Communities</div>
+    <h1 class="hero-title">
+      Laying the <span class="accent"><span class="underline-yellow">Foundation</span></span><br>
+      for a Better Tomorrow
+    </h1>
+    <p class="hero-desc">
+      Neev Foundation works tirelessly to empower underprivileged communities through education, healthcare, and sustainable livelihoods — one life at a time.
+    </p>
+    <div class="hero-btns">
+      <button class="btn-primary" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">Discover Our Work</button>
+      <button class="btn-secondary" onclick="document.getElementById('donate').scrollIntoView({behavior:'smooth'})">Support Us</button>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-num" data-count="20000">0</div><div class="stat-label">Food Distribution</div></div>
+      <div class="stat"><div class="stat-num" data-count="70">0</div><div class="stat-label">Educating Student Through <br>Neev Pathshal</div></div>
+      <div class="stat"><div class="stat-num" data-count="300">0</div><div class="stat-label">Trees where planted <br>Green</div></div>
+      <div class="stat"><div class="stat-num" data-count="10">0</div><div class="stat-label">Years of Service</div></div>
+    </div>
+  </div>
+  <div class="hero-image-col">
+    <div class="hero-card highlight"><span class="hero-card-icon">📚</span><div><h4>Education First</h4><p>Free schooling for 3,000+ children</p></div></div>
+    <div class="hero-card"><span class="hero-card-icon">🏥</span><div><h4>Health Camps</h4><p>Monthly free medical camps</p></div></div>
+    <div class="hero-card"><span class="hero-card-icon">🌱</span><div><h4>Green Initiatives</h4><p>10,000 trees planted this year</p></div></div>
+    <div class="hero-card"><span class="hero-card-icon">💼</span><div><h4>Skill Development</h4><p>Vocational training for youth</p></div></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-grid reveal">
+    <div class="about-visual">
+      <div class="about-visual-inner">
+    <img src="about.jpg" class="about-img">
+      </div>
+      <div class="about-visual-badge">Est. 2015 · 10 Years Strong</div>
+    </div>
+    <div>
+      <div class="section-label">About Us</div>
+      <h2 class="section-title">We Are the Neev — The Foundation You Build Upon</h2>
+      <p class="section-desc">Neev (meaning "foundation" in Hindi) Neev Foundation is a dedicated non-profit organization committed to uplifting underprivileged communities through education, healthcare, and social initiatives. With a strong belief that every individual deserves equal opportunities, we work at the grassroots level to bring meaningful change. Our efforts include providing educational support, organizing health camps, and distributing essential resources to those in need. Driven by compassion and community spirit, our volunteers strive to create a positive and lasting impact.<br> At Neev Foundation, we believe that small steps can build a stronger foundation for a better tomorrow.Since 2015, we have been a catalyst for change in rural and urban communities overall India </p>
+      <div class="about-points">
+        <div class="about-point"><div class="about-point-icon">🎯</div><div class="about-point-text"><h4>Our Mission</h4><p>To create lasting impact by empowering communities through holistic programs that address root causes of inequality.</p></div></div>
+        <div class="about-point"><div class="about-point-icon">👁️</div><div class="about-point-text"><h4>Our Vision</h4><p>A world where every child has access to quality education and every family lives with dignity and self-sufficiency.</p></div></div>
+        <div class="about-point"><div class="about-point-icon">💎</div><div class="about-point-text"><h4>Our Values</h4><p>Integrity, compassion, inclusivity, and accountability guide everything we do.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section id="programs">
+  <div class="reveal" style="text-align:center;">
+    <div class="section-label">📋 What We Do</div>
+    <h2 class="section-title">Our Programs & Initiatives</h2>
+    <p class="section-desc" style="margin:0 auto;">Comprehensive, community-driven programs designed for sustainable impact.</p>
+  </div>
+  <div class="programs-grid reveal">
+    <div class="program-card prog-green">
+      <div class="program-card-top"><div class="program-icon">📖</div><h3>Neev Pathshala (Education Initiative)s </h3><p>Through “Neev Pathshala,” the foundation is providing free education to over 100+ underprivileged children living in slum areas, helping them build a better future.</p></div>
+      <div class="program-card-bottom"><span>100+ Got Freely Educated</span><span class="prog-arrow">→</span></div>
+    </div>
+    <div class="program-card prog-blue">
+      <div class="program-card-top"><div class="program-icon">🏥</div><h3>Women’s Health Awareness</h3><p>Neev Foundation has distributed sanitary pads to more than 5,000 women and organized awareness programs on menstrual hygiene to promote health and dignity.</p></div>
+      <div class="program-card-bottom"><span>Created 5,000+ Awareness Program</span><span class="prog-arrow">→</span></div>
+    </div>
+    <div class="program-card prog-yellow">
+      <div class="program-card-top"><div class="program-icon">❤️ </div><h3>During The Pandamic</h3><p>During the COVID-19 pandemic, Neev Foundation took responsibility for the complete education of 28 children who lost their parents, ensuring their continued learning and stability.</p></div>
+      <div class="program-card-bottom"><span>100+ providing free education to over 100 underprivileged children</span><span class="prog-arrow">→</span></div>
+    </div>
+    <div class="program-card prog-teal">
+      <div class="program-card-top"><div class="program-icon">🌳</div><h3>Cleanliness Drive</h3><p>The organization conducted a continuous 101-hour cleanliness campaign to promote hygiene and public awareness, earning recognition in the Asia Book of Records.</p></div>
+      <div class="program-card-bottom"><span>101+ hour</span><span class="prog-arrow">→</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="gallery-header reveal">
+    <div><div class="section-label">📸 Moments</div><h2 class="section-title">Our Work in Action</h2></div>
+    <p class="section-desc">Every image tells a story of hope, resilience, and transformation.</p>
+  </div>
+  <div class="gallery-grid reveal">
+    <div class="gallery-item tall g1" data-caption="Asia Book of Records Certificate — 101-Hour Cleanliness Drive">
+      <div class="gallery-inner"><img src="certificate 1.jpg" alt="Asia Book of Records Certificate"></div>
+      <div class="gallery-overlay"><span class="gl-zoom">🔍</span><span class="gl-caption">Asia Book of Records</span></div>
+    </div>
+    <div class="gallery-item g2" data-caption="101 Hours Cleanliness Drive — News Coverage">
+      <div class="gallery-inner"><img src="new11.jpeg" alt="News Coverage"></div>
+      <div class="gallery-overlay"><span class="gl-zoom">🔍</span><span class="gl-caption">Media Coverage</span></div>
+    </div>
+    <div class="gallery-item g3" data-caption="Corporate Citizen Magazine Feature on Neev Foundation">
+      <div class="gallery-inner"><img src="mag 1.jpg" alt="Corporate Citizen Feature"></div>
+      <div class="gallery-overlay"><span class="gl-zoom">🔍</span><span class="gl-caption">Magazine Feature</span></div>
+    </div>
+    <div class="gallery-item wide g4" data-caption="Children's Day Out — Volunteers & Kids at Amusement Park">
+      <div class="gallery-inner"><img src="img12.jpg" alt="Volunteers with Children"></div>
+      <div class="gallery-overlay"><span class="gl-zoom">🔍</span><span class="gl-caption">Children's Day Out</span></div>
+    </div>
+    <div class="gallery-item g5" data-caption="Meeting with Dignitaries — Recognition & Outreach">
+      <div class="gallery-inner"><img src="om birla.PNG" alt="Meeting with Dignitaries"></div>
+      <div class="gallery-overlay"><span class="gl-zoom">🔍</span><span class="gl-caption">Meeting Dignitaries</span></div>
+    </div>
+    <div class="gallery-item tall g6" data-caption="National Youth Event — Neev Foundation Represented">
+      <div class="gallery-inner"><img src="modi ji 2.jpeg" alt="Meeting with Dignitaries"></div>
+      <div class="gallery-overlay"><span class="gl-zoom">🔍</span><span class="gl-caption">National Youth Event</span></div>
+    </div>
+    <div class="gallery-item wide g7" data-caption="Neev Foundation Pune Chapter — Women's Hygiene Drive">
+      <div class="gallery-inner"><img src="img16.jpeg" alt="Pune Chapter"></div>
+      <div class="gallery-overlay"><span class="gl-zoom">🔍</span><span class="gl-caption">Pune Chapter Drive</span></div>
+    </div>
+    <div class="gallery-item g8" data-caption="Community Outreach — Empowering Women & Girls">
+      <div class="gallery-inner"><img src="women 5.jpeg" alt="Women Empowerment"></div>
+      <div class="gallery-overlay"><span class="gl-zoom">🔍</span><span class="gl-caption">Women Empowerment</span></div>
+    </div>
+    <div class="gallery-item g9" data-caption="Field Activities — Building Bonds with Children">
+      <div class="gallery-inner"><img src="img10.jpeg" alt="Field Activities"></div>
+      <div class="gallery-overlay"><span class="gl-zoom">🔍</span><span class="gl-caption">Field Activities</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div style="text-align:center" class="reveal">
+    <div class="section-label">💬 Stories</div>
+    <h2 class="section-title">Voices of Change</h2>
+    <p class="section-desc" style="margin:0 auto;">Real stories from the communities we serve.</p>
+  </div>
+  <div class="testimonial-slider reveal">
+    <div class="testimonial-track" id="testimTrack">
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"Because of Neev Foundation's education program, my daughter is now the first person in our family to finish high school."</p>
+        <div class="testimonial-author"><div class="author-avatar">R</div><div><div class="author-name">Ramesh Patil</div><div class="author-role">Parent, Pune</div></div></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"The vocational training I received changed my life completely. I now run my own tailoring shop and support my entire family."</p>
+        <div class="testimonial-author"><div class="author-avatar">S</div><div><div class="author-name">Sunita Devi</div><div class="author-role">Entrepreneur, Nashik</div></div></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"Volunteering with Neev has been the most fulfilling experience of my life. The team is incredibly dedicated and the impact is very real."</p>
+        <div class="testimonial-author"><div class="author-avatar">A</div><div><div class="author-name">Arjun Sharma</div><div class="author-role">Volunteer, Mumbai</div></div></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"The health camp saved my mother's life. The doctors found a condition we didn't know about, and she received treatment for free."</p>
+        <div class="testimonial-author"><div class="author-avatar">P</div><div><div class="author-name">Priya Kulkarni</div><div class="author-role">Beneficiary, Kolhapur</div></div></div>
+      </div>
+    </div>
+    <div style="display:flex; align-items:center; gap:20px; margin-top:32px; flex-wrap:wrap;">
+      <div class="slider-controls">
+        <button class="slider-btn" onclick="moveSlider(-1)">←</button>
+        <button class="slider-btn" onclick="moveSlider(1)">→</button>
+      </div>
+      <div class="slider-dots" id="sliderDots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team">
+  <div style="text-align:center" class="reveal">
+    <div class="section-label">👥 Our People</div>
+    <h2 class="section-title">Meet the Team</h2>
+    <p class="section-desc" style="margin:0 auto;">Passionate individuals united by a common purpose.</p>
+  </div>
+  <div class="team-grid reveal">
+    <div class="team-card"><div class="team-avatar av1"><img src="AshishKapoor.png" alt="Ashish Kapoor"></div><div class="team-name">Ashish Kapoor</div><div class="team-role">Founder</div><div class="team-socials"><a class="team-social" href="https://www.instagram.com/ashish_kapooor?igsh=MXZ4a212NHpwbXhhcQ==">🔗</a><a class="team-social" href="#">✉️</a></div></div>
+    <div class="team-card"><div class="team-avatar av2"><img src="AnshuMetha.jpeg" alt="Anshu Mehta"></div><div class="team-name">Anshu Mehta</div><div class="team-role">Co-Founder</div><div class="team-socials"><a class="team-social" href="#">🔗</a><a class="team-social" href="#">✉️</a></div></div>
+    <div class="team-card"><div class="team-avatar av3"><img src="NeelanshUpadhyay.jpeg" alt="Neelansh Upadhyay"></div><div class="team-name">Neelansh Upadhyay</div><div class="team-role">Secretary</div><div class="team-socials"><a class="team-social" href="#">🔗</a><a class="team-social" href="#">✉️</a></div></div>
+    <div class="team-card"><div class="team-avatar av4"><img src="SwatiSingh.jpeg" alt="Swati Singh"></div><div class="team-name">Swati Singh</div><div class="team-role">Treasure</div><div class="team-socials"><a class="team-social" href="#">🔗</a><a class="team-social" href="#">✉️</a></div></div>
+    <div class="team-card"><div class="team-avatar av5"><img src="KunalSharda.jpeg" alt="Kunal Sharda"></div><div class="team-name">Dr.Kunal Sharda</div><div class="team-role">Core Member </div><div class="team-socials"><a class="team-social" href="#">🔗</a><a class="team-social" href="#">✉️</a></div></div>
+    <div class="team-card"><div class="team-avatar av6"><img src="Deepak.jpeg" alt="Kunal"></div><div class="team-name">Deepak</div><div class="team-role">Core Member</div><div class="team-socials"><a class="team-social" href="#">🔗</a><a class="team-social" href="#">✉️</a></div></div>
+  </div>
+</section>
+
+<!-- VOLUNTEER CTA -->
+<section id="voluntry" style="background:linear-gradient(135deg,#f0fdf4 0%,#dcfce7 100%);padding:80px 24px;">
+  <div class="reveal" style="text-align:center;max-width:680px;margin:0 auto;">
+    <div class="section-label">🙌 Join Us</div>
+    <h2 class="section-title">Become a Volunteer</h2>
+    <p class="section-desc" style="margin:0 auto 36px;">
+      Ready to make a real difference? Fill out our volunteer form and join a community of passionate changemakers working to uplift lives across India.
+    </p>
+    <a href="https://docs.google.com/forms/d/1VF4PQ0nNXMIsBoaTXUxVgoHcVer2LhV7xieXawMf_M4/edit" target="_blank"
+       style="display:inline-block;background:var(--green-dark);color:#fff;font-family:'Nunito',sans-serif;font-weight:700;font-size:1.05rem;padding:16px 40px;border-radius:50px;text-decoration:none;box-shadow:0 6px 24px rgba(26,107,60,0.3);transition:transform 0.2s,box-shadow 0.2s;"
+       onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 10px 30px rgba(26,107,60,0.4)'"
+       onmouseout="this.style.transform='';this.style.boxShadow='0 6px 24px rgba(26,107,60,0.3)'">
+      Fill Volunteer Form 🚀
+    </a>
+    <p style="margin-top:20px;font-family:'Nunito',sans-serif;font-size:0.88rem;color:#6b7280;">
+      Takes less than 2 minutes · We'll reach out within 48 hours
+    </p>
+  </div>
+</section>
+
+
+<!-- DONATE -->
+<section id="donate">
+  <div class="reveal" style="text-align:center;max-width:700px;margin:0 auto;">
+    <div class="donate-icon">❤️</div>
+    <div class="section-label" style="margin:0 auto 16px;">💛 Make a Difference</div>
+    <h2 class="section-title">Your Donation Changes Lives</h2>
+    <p class="section-desc">Every rupee you contribute goes directly to the communities that need it most. Scan the QR code below to donate instantly via UPI.</p>
+
+    <!-- QR Code Card -->
+    <div style="display:inline-block;background:#fff;border-radius:24px;padding:36px 48px;margin-top:32px;box-shadow:0 8px 40px rgba(26,107,60,0.15);border:2px solid #dcfce7;">
+      <p style="font-family:'Nunito',sans-serif;font-weight:700;font-size:0.85rem;color:var(--green-dark);letter-spacing:1px;text-transform:uppercase;margin-bottom:20px;">Scan &amp; Pay via UPI</p>
+
+      <!-- Replace the src below with your actual QR code image path, e.g. photos/donation-qr.png -->
+      <img src="QR.png"
+           alt="Donation QR Code"
+           style="width:220px;height:220px;object-fit:contain;display:block;margin:0 auto;border-radius:12px;"
+           onerror="this.src='https://api.qrserver.com/v1/create-qr-code/?size=220x220&color=1a6b3c&data=upi://pay?pa=neevfoundation1@okaxis&pn=Neev+Foundation&cu=INR';this.onerror=null;" />
+
+      <div style="margin-top:20px;font-family:'Nunito',sans-serif;">
+        <p style="font-size:0.82rem;color:#6b7280;margin-bottom:4px;"></p>
+        <p style="font-size:1rem;font-weight:700;color:#1f2937;letter-spacing:0.5px;"></p>
+      </div>
+    </div>
+
+    <p style="margin-top:28px;font-family:'Nunito',sans-serif;font-size:0.88rem;color:#6b7280;line-height:1.7;">
+      Works with PhonePe · Google Pay · Paytm · Any UPI App<br>
+      For large / corporate donations: <strong>neevfoundation1@gmail.com</strong>
+    </p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="reveal">
+    <div class="section-label">📞 Get In Touch</div>
+    <h2 class="section-title">We'd Love to Hear From You</h2>
+    <p class="section-desc">Whether you want to volunteer, partner, or simply know more — reach out and let's build together.</p>
+  </div>
+  <div class="contact-grid reveal">
+    <div class="contact-info">
+      <div class="contact-item">
+        <div class="contact-icon">📍</div><div><h4>Our Address</h4><p>Sundar Nagar Gali No.01 h no 16/17 324002, Kota</p></div></div>
+      <div class="contact-item"><div class="contact-icon">📞</div><div><h4>Phone</h4><p>+91 8107978462 <br>+91 7976327798 </p></div></div>
+      <div class="contact-item"><div class="contact-icon">✉️</div><div><h4>Email</h4><p>neevfoundation1@gmail.com</p></div></div>
+      <div class="contact-item"><div class="contact-icon">🕐</div><div><h4>Working Hours</h4><p>Monday – Saturday: 9:00 AM – 6:00 PM<br>Sunday: Closed</p></div>
+  </div>
+    
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:0;">
+        <div class="nav-logo-icon">
+          <img src="neevlogo1.jpg" alt="Neev Logo">
+        </div>
+        <span class="nav-logo-text" style="color:#fff;">Neev Foundation</span>
+      </div>
+      <p class="footer-desc">Building stronger communities since 2009. Every action we take is rooted in compassion, dignity, and the belief that together, we can change the world.</p>
+      <div class="footer-social">
+        <a class="fsocial" href="https://www.facebook.com/profile.php?id=100004082130335&ref=NONE_ig_profile_ac" target="_blank">f</a>
+        <a class="fsocial" href="https://www.linkedin.com/company/neev-foundation/" target="_blank">in</a>
+        <a class="fsocial" href="https://www.instagram.com/neev_foundation__?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank"><img src="instagram2.jpg" class="social-icon"></a>          
+  <i class="fa-brands fa-instagram"></i>
+</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#team">Our Team</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Programs</h4>
+      <ul>
+        <li><a href="#">Education for All</a></li>
+        <li><a href="#">Health & Wellness</a></li>
+        <li><a href="#">Skill Development</a></li>
+        <li><a href="#">Green Earth</a></li>
+        <li><a href="#">Women Empowerment</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Get Involved</h4>
+      <ul>
+        <li><a href="#donate">Donate</a></li>
+        <li><a href="#contact">Volunteer</a></li>
+        <li><a href="#contact">Partner With Us</a></li>
+        <li><a href="#">Annual Reports</a></li>
+        <li><a href="#">Media & Press</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2024 Neev Foundation. All rights reserved. Built with ❤️ for a better tomorrow.</p>
+    <p><a href="#">Privacy Policy</a> ·  <a href="#">80G Tax Exemption</a></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
